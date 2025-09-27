@@ -1,0 +1,13 @@
+{
+  "tunnelUrl": "100.124.138.72:3389",
+  "username": "runneradmin",
+  "password": "P@ssw0rd!",
+  "connectionString": "100.124.138.72:3389",
+  "method": "vpn-direct",
+  "status": "ready",
+  "tailscaleIP": "100.124.138.72",
+  "timestamp": "2025-09-27 10:05:43 UTC",
+  "provider": "tailscale",
+  "host": "100.124.138.72",
+  "port": "3389"
+}
